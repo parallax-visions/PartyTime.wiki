@@ -1,0 +1,41 @@
+I'm going to, pretty succinctly, describe each element of the game which will be provided detail on their own separate pages.
+
+## Game Modes
+* Story Mode - Single-Player campaign that explains the game world.
+* Party Royale - Multiplayer mode for 4-8 players.
+* Team Party - Multiplayer mode that allows 4-8 players to form in teams whose size is an even number
+* Mini-Game Practice - Play just the mini games
+
+## Settings
+Pretty self-explanatory, but we'll allow the player to set key bindings, adjust graphics and audio, and enable accessibility features from this menu.
+
+## Party Towns
+These are the game boards. In general, they will all function  the same way. Each map will have its own theme and special events that are triggered by landing on "?" spaces. Current town ideas are
+
+* Metrovania - Game board with randomly generated paths. 
+* Party Unkown Battleground - Players start in different spots on a board filled with game-shattering "?" events
+* Wacky Wilds - Enchanted forest where it's easy to lose your way. 
+* Triplet Peaks - Small town haunted by a serial killer. Players must help town discover who the killer is.
+* Underground Government Facility - Lab for secret government experiments. 
+
+## Map Spots
+Maps will have a few basic spot types that will be laid out in fun, creative ways.
+
+* "+" Spot - Awards the player who lands on it some cash.
+* "-" Spot - Takes away some cash from the player who lands on it.
+* "?" Spot - Triggers map-specific event
+* "I" Spot - Landing player has a chance to score some items
+* "!" Spot - Landing player plays roulette.
+* "B" Spot - Starts Battle game where players wager some cash for the pot.
+* "$" Spot - Starts Casino game where landing player gambles to double their cash or lose it all.
+* ":(" Spot - Landing player visits the Supreme Overlord, our President.
+
+## Not Spots but still on the map
+These aren't spots to land on, but each map will feature these locations
+
+* Emblem Purchase - Passing players are given opportunity to exchange cash for an emblem
+* Item Store - Passing players are given opportunity to exchange cash for items.
+* Back-Alley "Partner" - Passing players can steal cash/items/emblems from other players in exchange for cash.
+
+## Items
+Items that can be used at the beginning of a player's turn _before_ they roll.
