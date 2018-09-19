@@ -29,6 +29,7 @@ Maps will have a few basic spot types that will be laid out in fun, creative way
 * "B" Spot - Starts Battle game where players wager some cash for the pot.
 * "$" Spot - Starts Casino game where landing player gambles to double their cash or lose it all.
 * ":(" Spot - Landing player visits the Supreme Overlord, our President.
+* Government Regulatory Office - Passing this spot requires player to pay a toll. Landing on it rewards the player with collected Cash.
 
 ## Not Spots but still on the map
 These aren't spots to land on, but each map will feature these locations
