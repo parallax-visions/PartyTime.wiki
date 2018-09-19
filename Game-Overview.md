@@ -39,3 +39,11 @@ These aren't spots to land on, but each map will feature these locations
 
 ## Items
 Items that can be used at the beginning of a player's turn _before_ they roll.
+
+* Weak stimulant - Lets you roll two (2) dice
+* Strong Stimulant - Lets you roll three (3) dice
+* Downer - Lets you roll one (1) die with a max value of 3.
+* Dissociative - Forces the player to move backwards on their turn. Can be counter-acted with stimulants.
+* Burner - Lets player make an item purchase from anywhere on the map. Not every item is available.
+* Psychedelics - An incomprehensible haze brings the player to the emblem location.
+* "A Favor" - Stops "Partner" from "managing your inventory". Can only be bought from him or "I" Spot.
