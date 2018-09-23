@@ -28,3 +28,6 @@ Google Drive | [Link](https://drive.google.com/drive/folders/1C9i5Ed1XUNN8MejcLb
 * Sprint 2
 	- 9/30/18
 	- Implement Main Menu
+* Sprint 3
+	- 10/7/18
+	- Implement Items and Item Shop
