@@ -17,3 +17,14 @@ Name | Link
 Github Repo | [Link](https://github.com/CurtisVonRubenhoff/PartyTime)
 Waffle Board | [Link](https://waffle.io/CurtisVonRubenhoff/PartyTime)
 Google Drive | [Link](https://drive.google.com/drive/folders/1C9i5Ed1XUNN8MejcLbF9gqLebx5nAxpP?usp=sharing)
+
+## Sprint Schedule
+* Sprint 0
+	- 9/16/18
+	- Created Game Prototype
+* Sprint 1
+	- 9/23/18
+	- Implement Emblem purchases
+* Sprint 2
+	- 9/30/18
+	- Implement Main Menu
