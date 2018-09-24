@@ -16,16 +16,18 @@ Pretty self-explanatory, but we'll allow the player to set key bindings, adjust 
 * Illuminati - ??? **Original Game: ???**
 
 ## Non-playable Characters
-* The Deer/Llama Thing - Really not sure what this thing even is. **Original Game: Wander**
+* The Deer/Llama Thing - Really not sure what this thing even is. Resident Item dude **Original Game: Wander**
+* Rainbow Police - Antagonist of Panchromia map. **Original Game: Rainbow Runner**
 
 ## Party Towns
-These are the game boards. In general, they will all function  the same way. Each map will have its own theme and special events that are triggered by landing on "?" spaces. Current town ideas are
+These are the game boards. In general, they will all function  the same way. Each map will have its own theme and special events that are triggered by landing on "?" spaces. **NOTE** These are just ideas. Not all of these will be made. Current town ideas are:
 
+* Panchromia - City under harsh rule of Rainbow Police **Original Game: Rainbow Runner**
+* 2nd International Space Station - The deathbed of humanity **Original Game: Last Man Alive**
 * Rogue Town - Game board with randomly generated paths. 
 * Party Unknown Battleground - Players start in different spots on a board filled with game-shattering "?" events
 * Wacky Wilds - Enchanted forest where it's easy to lose your way. 
 * Underground Government Facility - Lab for secret government experiments. 
-* Panchromia - City under harsh rule of Rainbow Police
 
 ## Map Spots
 Maps will have a few basic spot types that will be laid out in fun, creative ways.
