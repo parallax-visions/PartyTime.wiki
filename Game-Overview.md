@@ -17,6 +17,8 @@ Pretty self-explanatory, but we'll allow the player to set key bindings, adjust 
 
 ## Non-playable Characters
 * The Deer/Llama Thing - Really not sure what this thing even is. Resident Item dude **Original Game: Wander**
+
+## Antagonists
 * Rainbow Police - Antagonist of Panchromia map. **Original Game: Rainbow Runner**
 
 ## Party Towns
