@@ -13,10 +13,10 @@ Pretty self-explanatory, but we'll allow the player to set key bindings, adjust 
 These are the game boards. In general, they will all function  the same way. Each map will have its own theme and special events that are triggered by landing on "?" spaces. Current town ideas are
 
 * Metrovania - Game board with randomly generated paths. 
-* Party Unkown Battleground - Players start in different spots on a board filled with game-shattering "?" events
+* Party Unknown Battleground - Players start in different spots on a board filled with game-shattering "?" events
 * Wacky Wilds - Enchanted forest where it's easy to lose your way. 
-* Triplet Peaks - Small town haunted by a serial killer. Players must help town discover who the killer is.
 * Underground Government Facility - Lab for secret government experiments. 
+* Panchromia - City under harsh rule of Rainbow Police
 
 ## Map Spots
 Maps will have a few basic spot types that will be laid out in fun, creative ways.
