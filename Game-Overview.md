@@ -9,6 +9,10 @@ I'm going to, pretty succinctly, describe each element of the game which will be
 ## Settings
 Pretty self-explanatory, but we'll allow the player to set key bindings, adjust graphics and audio, and enable accessibility features from this menu.
 
+## Characters
+* Jerry Jerry Lewis - The Last Man Alive
+* Two Claws - He's got two claws. Count 'em! One, Two!
+
 ## Party Towns
 These are the game boards. In general, they will all function  the same way. Each map will have its own theme and special events that are triggered by landing on "?" spaces. Current town ideas are
 
