@@ -16,10 +16,13 @@ Pretty self-explanatory, but we'll allow the player to set key bindings, adjust 
 * Illuminati Henchman - ??? **Original Game: ???**
 
 ## Non-playable Characters
-* The Deer/Llama Thing - Really not sure what this thing even is. Resident Item dude **Original Game: Wander**
+Characters that are not playable in the game, but are important to the world.
 
-## Antagonists
+### Antagonists
 * Rainbow Police - Antagonist of Panchromia map. **Original Game: Rainbow Runner**
+
+### Supporting Characters
+* The Deer/Llama Thing - Really not sure what this thing even is. Resident Item dude **Original Game: Wander**
 
 ## Party Towns
 These are the game boards. In general, they will all function  the same way. Each map will have its own theme and special events that are triggered by landing on "?" spaces. **NOTE** These are just ideas. Not all of these will be made. Current town ideas are:
