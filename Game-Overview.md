@@ -12,7 +12,7 @@ Pretty self-explanatory, but we'll allow the player to set key bindings, adjust 
 ## Party Towns
 These are the game boards. In general, they will all function  the same way. Each map will have its own theme and special events that are triggered by landing on "?" spaces. Current town ideas are
 
-* Metrovania - Game board with randomly generated paths. 
+* Rogue Town - Game board with randomly generated paths. 
 * Party Unknown Battleground - Players start in different spots on a board filled with game-shattering "?" events
 * Wacky Wilds - Enchanted forest where it's easy to lose your way. 
 * Underground Government Facility - Lab for secret government experiments. 
