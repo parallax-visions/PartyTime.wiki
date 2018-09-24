@@ -13,7 +13,7 @@ Pretty self-explanatory, but we'll allow the player to set key bindings, adjust 
 * Jerry Jerry Lewis - The Last Man Alive. **Original Game: Last Man Alive**
 * Two Claws - He's got two claws. Count 'em! One, Two! **Original Game: Rainbow Runner**
 * Dirkules - Celestial Champion with no dick. **Original Game: Colosseum Stellarum**
-* Illuminati - ??? **Original Game: ???**
+* Illuminati Henchman - ??? **Original Game: ???**
 
 ## Non-playable Characters
 * The Deer/Llama Thing - Really not sure what this thing even is. Resident Item dude **Original Game: Wander**
