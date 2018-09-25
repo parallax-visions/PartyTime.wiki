@@ -10,12 +10,12 @@ I'm going to, pretty succinctly, describe each element of the game which will be
 Pretty self-explanatory, but we'll allow the player to set key bindings, adjust graphics and audio, and enable accessibility features from this menu.
 
 ## Playable Characters
-* Jerry Jerry Lewis - The Last Man Alive. **Original Game: Last Man Alive**
 * Two Claws - He's got two claws. Count 'em! One, Two! **Original Game: Rainbow Runner**
+* Jerry Jerry Lewis - The Last Man Alive. **Original Game: Last Man Alive**
 * Dirkules - Celestial Champion with no dick. **Original Game: Colosseum Stellarum**
-* Illuminati Henchman - ??? **Original Game: ???**
 * Jerrald Jerrald Jerrald - Village idiot. **Original Game: First Man Smelting**
 * Space Marine - He kills cyborgs... in space. **Original Game: Interference**
+* Illuminati Henchman - ??? **Original Game: ???**
 * Barron - Writer **Unlocked on completion of Story with every other character**
 * Michael - Artist **Unlocked on completion of Story with every other character**
 * Curtis - Programmer **Unlocked on completion of Story with every other character**
@@ -30,9 +30,9 @@ Characters that are not playable in the game, but are important to the world.
 ### Antagonists
 * Rainbow Police - Antagonist of Panchromia map. **Original Game: Rainbow Runner**
 * Crippling Sense of Loneliness - Antagonist of 2nd ISS. **Original Game: Last Man Alive**
-* Boswell Family - Antagonist of Pre-historic Earth. **Original Game: First Man Smelting**
+* Immortal Godthings - Antagonists of The Plane Above. **Original Game: Colosseum Stellarum**
+* Boswell Family - Antagonists of Prehistoric Earth. **Original Game: First Man Smelting**
 * The Collective - Antagonist of Abandoned Research Facility. **Original Game: Interference**
-* Immortal Godthings - Angtagonist of The Plane Above. **Original Game: Colosseum Stellarum**
 * ??? - Antagonist of Underground Government Facility **Original Game: ???**
 
 ### Supporting Characters
