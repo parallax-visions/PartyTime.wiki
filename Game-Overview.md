@@ -32,6 +32,8 @@ Characters that are not playable in the game, but are important to the world.
 * Crippling Sense of Loneliness - Antagonist of 2nd ISS. **Original Game: Last Man Alive**
 * Boswell Family - Antagonist of Pre-historic Earth. **Original Game: First Man Smelting**
 * The Collective - Antagonist of Abandoned Research Facility. **Original Game: Interference**
+* Immortal Godthings - Angtagonist of The Plane Above. **Original Game: Colosseum Stellarum**
+* ??? - Antagonist of Underground Government Facility **Original Game: ???**
 
 ### Supporting Characters
 * The Deer/Llama Thing - Really not sure what this thing even is. Resident Item dude **Original Game: Wander**
@@ -41,11 +43,12 @@ These are the game boards. In general, they will all function  the same way. Eac
 
 * Panchromia - City under harsh rule of Rainbow Police **Original Game: Rainbow Runner**
 * 2nd International Space Station - The deathbed of humanity **Original Game: Last Man Alive**
+* The Plane Above - Fighting place used to find Celestial Champion **Original Game: Colosseum Stellarum**
 * Prehistoric Earth - Forest where it's easy to lose your way. **Original Game: First Man Smelting**
 * Abandoned Research Facility - Free of cyborgs. We swear. **Original Game: Interference**
+* Underground Government Facility - Lab for secret government experiments. **Original Game: ???**
 * Rogue Town - Game board with randomly generated paths. 
 * Party Unknown Battleground - Players start in different spots on a board filled with game-shattering "?" events
-* Underground Government Facility - Lab for secret government experiments. 
 
 ## Map Spots
 Maps will have a few basic spot types that will be laid out in fun, creative ways.
