@@ -1,5 +1,17 @@
 I'm going to, pretty succinctly, describe each element of the game which will be provided detail on their own separate pages.
 
+## Table of Contents
+* [Game Modes](https://github.com/CurtisVonRubenhoff/PartyTime/wiki/Game-Overview#game-modes)
+* [Settings](https://github.com/CurtisVonRubenhoff/PartyTime/wiki/Game-Overview#settings)
+* [Playable Characters](https://github.com/CurtisVonRubenhoff/PartyTime/wiki/Game-Overview#playable-characters)
+* [Non-Playable Characters](https://github.com/CurtisVonRubenhoff/PartyTime/wiki/Game-Overview#non-playable-characters)
+* [Party Towns](https://github.com/CurtisVonRubenhoff/PartyTime/wiki/Game-Overview#party-towns)
+* [Map Spots](https://github.com/CurtisVonRubenhoff/PartyTime/wiki/Game-Overview#map-spots)
+* [Not Spots But Still On The Map](https://github.com/CurtisVonRubenhoff/PartyTime/wiki/Game-Overview#not-spots-but-still-on-the-map)
+* [Items](https://github.com/CurtisVonRubenhoff/PartyTime/wiki/Game-Overview#items)
+* [Mini Games](https://github.com/CurtisVonRubenhoff/PartyTime/wiki/Game-Overview#mini-games)
+
+
 ## Game Modes
 * Story Mode - Single-Player campaign that explores the game world.
 * Party Royale - Multiplayer mode for 4-8 players.
@@ -27,7 +39,7 @@ Characters that are not playable in the game, but are important to the world.
 
 * The Great One - De facto ruler of existence, creator of The Trans-dimensional Party, and sexual deviant. His perspective is infinite and cares not for the suffering of the universe he brought into existence. His ultimate goal is to crack jokes and have fun.
 
-### Antagonists
+#### Antagonists
 * Rainbow Police - Antagonist of Panchromia map. **Original Game: Rainbow Runner**
 * Crippling Sense of Loneliness - Antagonist of 2nd ISS. **Original Game: Last Man Alive**
 * Immortal Godthings - Antagonists of The Plane Above. **Original Game: Colosseum Stellarum**
@@ -35,7 +47,7 @@ Characters that are not playable in the game, but are important to the world.
 * The Collective - Antagonist of Abandoned Research Facility. **Original Game: Interference**
 * ??? - Antagonist of Underground Government Facility **Original Game: ???**
 
-### Supporting Characters
+#### Supporting Characters
 * The Deer/Llama Thing - Really not sure what this thing even is. Resident Item dude **Original Game: Wander**
 
 ## Party Towns
