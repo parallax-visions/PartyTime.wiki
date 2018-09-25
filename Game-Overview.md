@@ -72,16 +72,11 @@ Items that can be used at the beginning of a player's turn _before_ they roll.
 * "A Favor" - Stops "Partner" from "managing your inventory". Can only be bought from him or "I" Spot.
 
 ## Mini-Games
-These break down into a few categories. Not going to explain each one here, will likely make a page for each.
+These break down into a few categories. Not going to list each one here, will likely make a page for each category.
 
-### Free-For-All Games
-
-### 2 vs 2 Games
-
-### 3 vs 1 Games
-
-### Battle Games
-
-### Item Games
-
-### Casino Games
+* Free-For-All Games
+* 2 vs 2 Games
+* 3 vs 1 Games
+* Battle Games
+* Item Games
+* Casino Games
