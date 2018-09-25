@@ -1,7 +1,7 @@
 I'm going to, pretty succinctly, describe each element of the game which will be provided detail on their own separate pages.
 
 ## Game Modes
-* Story Mode - Single-Player campaign that explains the game world.
+* Story Mode - Single-Player campaign that explores the game world.
 * Party Royale - Multiplayer mode for 4-8 players.
 * Team Party - Multiplayer mode that allows 4-8 players to form in teams whose size is an even number
 * Mini-Game Practice - Play just the mini games
@@ -22,6 +22,9 @@ Characters that are not playable in the game, but are important to the world.
 
 ### Antagonists
 * Rainbow Police - Antagonist of Panchromia map. **Original Game: Rainbow Runner**
+* Crippling Sense of Loneliness - Antagonist of 2nd ISS. **Original Game: Last Man Alive**
+* Boswell Family - Antagonist of Pre-historic Earth. **Original Game: First Man Smelting**
+* The Collective - Antagonist of Abandoned Research Facility. **Original Game: Interference**
 
 ### Supporting Characters
 * The Deer/Llama Thing - Really not sure what this thing even is. Resident Item dude **Original Game: Wander**
@@ -31,9 +34,10 @@ These are the game boards. In general, they will all function  the same way. Eac
 
 * Panchromia - City under harsh rule of Rainbow Police **Original Game: Rainbow Runner**
 * 2nd International Space Station - The deathbed of humanity **Original Game: Last Man Alive**
+* Prehistoric Earth - Forest where it's easy to lose your way. **Original Game: First Man Smelting**
+* Abandoned Research Facility - Free of cyborgs. We swear. **Original Game: Interference**
 * Rogue Town - Game board with randomly generated paths. 
 * Party Unknown Battleground - Players start in different spots on a board filled with game-shattering "?" events
-* Wacky Wilds - Enchanted forest where it's easy to lose your way. 
 * Underground Government Facility - Lab for secret government experiments. 
 
 ## Map Spots
@@ -41,6 +45,7 @@ Maps will have a few basic spot types that will be laid out in fun, creative way
 
 * "+" Spot - Awards the player who lands on it some cash.
 * "-" Spot - Takes away some cash from the player who lands on it.
+* Emblem Purchase - Passing players are given opportunity to exchange cash for an emblem
 * "?" Spot - Triggers map-specific event
 * "I" Spot - Landing player has a chance to score some items
 * "!" Spot - Landing player plays roulette.
@@ -52,7 +57,6 @@ Maps will have a few basic spot types that will be laid out in fun, creative way
 ## Not Spots but still on the map
 These aren't spots to land on, but each map will feature these locations
 
-* Emblem Purchase - Passing players are given opportunity to exchange cash for an emblem
 * Item Store - Passing players are given opportunity to exchange cash for items.
 * Back-Alley "Partner" - Passing players can steal cash/items/emblems from other players in exchange for cash.
 
@@ -64,5 +68,5 @@ Items that can be used at the beginning of a player's turn _before_ they roll.
 * Downer - Lets you roll one (1) die with a max value of 3.
 * Dissociative - Forces the player to move backwards on their turn. Can be counter-acted with stimulants.
 * Burner - Lets player make an item purchase from anywhere on the map. Not every item is available.
-* Psychedelics - An incomprehensible haze brings the player to the emblem location.
+* Psychedelic - An incomprehensible haze brings the player to the emblem location.
 * "A Favor" - Stops "Partner" from "managing your inventory". Can only be bought from him or "I" Spot.
