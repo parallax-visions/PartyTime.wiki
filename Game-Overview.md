@@ -70,3 +70,18 @@ Items that can be used at the beginning of a player's turn _before_ they roll.
 * Burner - Lets player make an item purchase from anywhere on the map. Not every item is available.
 * Psychedelic - An incomprehensible haze brings the player to the emblem location.
 * "A Favor" - Stops "Partner" from "managing your inventory". Can only be bought from him or "I" Spot.
+
+## Mini-Games
+These break down into a few categories. Not going to explain each one here, will likely make a page for each.
+
+### Free-For-All Games
+
+### 2 vs 2 Games
+
+### 3 vs 1 Games
+
+### Battle Games
+
+### Item Games
+
+### Casino Games
