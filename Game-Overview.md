@@ -18,6 +18,8 @@ Pretty self-explanatory, but we'll allow the player to set key bindings, adjust 
 ## Non-playable Characters
 Characters that are not playable in the game, but are important to the world.
 
+* The Great One - De facto ruler of existence, creator of The Trans-dimensional Party, and sexual deviant. His perspective is infinite and cares not for the suffering of the universe he brought into existence. His ultimate goal is to crack jokes and have fun.
+
 ### Antagonists
 * Rainbow Police - Antagonist of Panchromia map. **Original Game: Rainbow Runner**
 
