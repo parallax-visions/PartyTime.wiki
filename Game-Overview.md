@@ -1,7 +1,7 @@
 I'm going to, pretty succinctly, describe each element of the game which will be provided detail on their own separate pages.
 
 ## Table of Contents
-. [Game Modes](https://github.com/CurtisVonRubenhoff/PartyTime/wiki/Game-Overview#game-modes)
+1. [Game Modes](https://github.com/CurtisVonRubenhoff/PartyTime/wiki/Game-Overview#game-modes)
 	- [Story Mode](https://github.com/CurtisVonRubenhoff/PartyTime/wiki/Story-Mode)
 	- [Party Royale](https://github.com/CurtisVonRubenhoff/PartyTime/wiki/Party-Royale)
 	- [Team Party](https://github.com/CurtisVonRubenhoff/PartyTime/wiki/Team-Party)
