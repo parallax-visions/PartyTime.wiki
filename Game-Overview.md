@@ -1,4 +1,4 @@
-I'm going to, pretty succinctly, describe each element of the game which will be provided detail on their own separate pages.
+Numbered Categories are linked to their description on this page, but more specific topics all link to their own page.
 
 ## Table of Contents
 1. [Game Modes](https://github.com/CurtisVonRubenhoff/PartyTime/wiki/Game-Overview#game-modes)
