@@ -2,7 +2,7 @@
 2. [Story](https://github.com/CurtisVonRubenhoff/PartyTime/wiki/Broad-Story-Description)
 3. [Development Plan](https://github.com/CurtisVonRubenhoff/PartyTime/wiki/Development-Plan)
 4. [Design Doc](https://github.com/CurtisVonRubenhoff/PartyTime/wiki/Game-Overview)
-	1. [Game Modes](https://github.com/CurtisVonRubenhoff/PartyTime/wiki/Game-Overview#game-modes)
+	1. [Game Modes](https://github.com/CurtisVonRubenhoff/PartyTime/wiki/GDD-Overview#game-modes)
 		- [Story Mode](https://github.com/CurtisVonRubenhoff/PartyTime/wiki/Story-Mode)
 		- [Party Royale](https://github.com/CurtisVonRubenhoff/PartyTime/wiki/Party-Royale)
 		- [Team Party](https://github.com/CurtisVonRubenhoff/PartyTime/wiki/Team-Party)
