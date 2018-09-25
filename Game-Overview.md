@@ -1,6 +1,6 @@
-Numbered Categories are linked to their description on this page, but more specific topics all link to their own page.
-
 ## Table of Contents
+*Numbered Categories are linked to their description on this page, but more specific topics all link to their own page.*
+
 1. [Game Modes](https://github.com/CurtisVonRubenhoff/PartyTime/wiki/Game-Overview#game-modes)
 	- [Story Mode](https://github.com/CurtisVonRubenhoff/PartyTime/wiki/Story-Mode)
 	- [Party Royale](https://github.com/CurtisVonRubenhoff/PartyTime/wiki/Party-Royale)
