@@ -14,6 +14,8 @@ Pretty self-explanatory, but we'll allow the player to set key bindings, adjust 
 * Two Claws - He's got two claws. Count 'em! One, Two! **Original Game: Rainbow Runner**
 * Dirkules - Celestial Champion with no dick. **Original Game: Colosseum Stellarum**
 * Illuminati Henchman - ??? **Original Game: ???**
+* Jerrald Jerrald Jerrald - Village idiot. **Original Game: First Man Smelting**
+* Space Marine - He kills cyborgs... in space. **Original Game: Interference**
 
 ## Non-playable Characters
 Characters that are not playable in the game, but are important to the world.
