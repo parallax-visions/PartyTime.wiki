@@ -16,6 +16,11 @@ Pretty self-explanatory, but we'll allow the player to set key bindings, adjust 
 * Illuminati Henchman - ??? **Original Game: ???**
 * Jerrald Jerrald Jerrald - Village idiot. **Original Game: First Man Smelting**
 * Space Marine - He kills cyborgs... in space. **Original Game: Interference**
+* Barron - Writer **Unlocked on completion of Story with every other character**
+* Michael - Artist **Unlocked on completion of Story with every other character**
+* Curtis - Programmer **Unlocked on completion of Story with every other character**
+
+(not 100% sold on including ourselves in the game cause it seems kinda narcissistic, but thought it would be funny to imply our reality was included in the multiverse that got destroyed)
 
 ## Non-playable Characters
 Characters that are not playable in the game, but are important to the world.
